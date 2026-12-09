@@ -6,8 +6,8 @@
     <title>Clearance Certificate</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f9fa;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -19,28 +19,37 @@
             background-color: #ffffff;
             width: 100%;
             max-width: 800px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            border-top: 8px solid #808080; /* Grey top border */
-            border-bottom: 8px solid #808080; /* Grey bottom border */
-            padding: 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            /* Top and bottom gray borders */
+            border-top: 15px solid #808080;
+            border-bottom: 15px solid #808080;
+            padding: 50px 60px;
             box-sizing: border-box;
         }
         h1 {
-            font-size: 18px;
+            font-size: 19px;
             font-weight: bold;
-            margin-bottom: 30px;
+            margin-top: 0;
+            margin-bottom: 40px;
             color: #000;
+            line-height: 1.4;
         }
-        .info-row {
-            display: flex;
-            margin-bottom: 8px;
-            font-size: 14px;
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
         }
-        .label {
-            width: 200px;
+        .info-table td {
+            padding: 8px 0;
+            vertical-align: top;
+            font-size: 15px;
             color: #333;
         }
+        .label {
+            width: 40%;
+            font-weight: normal;
+        }
         .value {
+            width: 60%;
             font-weight: bold;
             color: #000;
         }
@@ -51,26 +60,28 @@
     <div class="certificate-container">
         <h1>This Clearance Certificate is issued by the Ethiopia Ministry Of Revenues to :</h1>
         
-        <div class="info-row">
-            <div class="label">Taxpayer TIN:</div>
-            <div class="value">0080544342</div>
-        </div>
-        <div class="info-row">
-            <div class="label">Taxpayer Name:</div>
-            <div class="value">MUHAOSE TRADING P L C</div>
-        </div>
-        <div class="info-row">
-            <div class="label">Clearance Submission Id:</div>
-            <div class="value">59503</div>
-        </div>
-        <div class="info-row">
-            <div class="label">Clearance Type:</div>
-            <div class="value">Bid Participation</div>
-        </div>
-        <div class="info-row">
-            <div class="label">Clearance Issued Date:</div>
-            <div class="value">2026-08-27</div>
-        </div>
+        <table class="info-table">
+            <tr>
+                <td class="label">Taxpayer TIN:</td>
+                <td class="value">0080544342</td>
+            </tr>
+            <tr>
+                <td class="label">Taxpayer Name:</td>
+                <td class="value">MUHAOSE TRADING P L C</td>
+            </tr>
+            <tr>
+                <td class="label">Clearance Submission Id:</td>
+                <td class="value">59503</td>
+            </tr>
+            <tr>
+                <td class="label">Clearance Type:</td>
+                <td class="value">Bid Participation</td>
+            </tr>
+            <tr>
+                <td class="label">Clearance Issued Date:</td>
+                <td class="value">2026-08-27</td>
+            </tr>
+        </table>
     </div>
 
 </body>
