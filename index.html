@@ -1,47 +1,77 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172033">
-  <title>Clearance Certificate — Sample Viewer</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; padding: 18px 12px 32px;
-      background: #f3f5f8; color: #172033;
-      font-family: Arial, sans-serif;
-    }
-    main { width: 100%; max-width: 760px; margin: 0 auto; }
-    .notice {
-      padding: 13px 15px; margin-bottom: 14px;
-      border: 1px solid #d7a33a; border-radius: 10px;
-      background: #fff8e8; color: #684700;
-      font-size: 14px; line-height: 1.5;
-    }
-    h1 { font-size: 19px; margin: 0 0 12px; }
-    .image-frame {
-      overflow: hidden; background: white;
-      border: 1px solid #dce1e8; border-radius: 8px;
-      box-shadow: 0 4px 18px rgba(20,32,51,.08);
-    }
-    img { display: block; width: 100%; height: auto; }
-    footer { margin-top: 12px; color: #667085; font-size: 12px; line-height: 1.5; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clearance Certificate</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .certificate-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 800px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-top: 8px solid #808080; /* Grey top border */
+            border-bottom: 8px solid #808080; /* Grey bottom border */
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #000;
+        }
+        .info-row {
+            display: flex;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        .label {
+            width: 200px;
+            color: #333;
+        }
+        .value {
+            font-weight: bold;
+            color: #000;
+        }
+    </style>
 </head>
 <body>
-  <main>
-    <div class="notice">
-      <strong>SAMPLE ONLY — NOT AN OFFICIAL GOVERNMENT WEBSITE OR CERTIFICATE.</strong>
-      This page displays an example image for demonstration. It does not verify
-      tax clearance status or issue government documents.
+
+    <div class="certificate-container">
+        <h1>This Clearance Certificate is issued by the Ethiopia Ministry Of Revenues to :</h1>
+        
+        <div class="info-row">
+            <div class="label">Taxpayer TIN:</div>
+            <div class="value">0080544342</div>
+        </div>
+        <div class="info-row">
+            <div class="label">Taxpayer Name:</div>
+            <div class="value">MUHAOSE TRADING P L C</div>
+        </div>
+        <div class="info-row">
+            <div class="label">Clearance Submission Id:</div>
+            <div class="value">59503</div>
+        </div>
+        <div class="info-row">
+            <div class="label">Clearance Type:</div>
+            <div class="value">Bid Participation</div>
+        </div>
+        <div class="info-row">
+            <div class="label">Clearance Issued Date:</div>
+            <div class="value">2026-08-27</div>
+        </div>
     </div>
-    <h1>Clearance Certificate — Sample</h1>
-    <div class="image-frame">
-      <img src="certificate-sample.jpg"
-           alt="Example clearance certificate screenshot">
-    </div>
-    <footer>Demonstration image viewer. For official verification, use the Ministry of Revenue website.</footer>
-  </main>
+
 </body>
 </html>
